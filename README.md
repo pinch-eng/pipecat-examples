@@ -67,6 +67,7 @@ Ready to explore more? These are two of the most useful examples for common use 
 
 - **[translation-chatbot](translation-chatbot/)** - Real-time language translation
 - **[daily-multi-translation](daily-multi-translation/)** - Multi-language conference calls
+- **[pinch-realtime-translation](pinch-realtime-translation/)** - Pinch real-time translation
 
 ### **Support, Educational & Specialized**
 
